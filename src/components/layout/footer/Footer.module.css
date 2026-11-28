@@ -17,6 +17,10 @@ footer {
     flex-wrap: wrap;
 }
 
+.desc_texto {
+    padding: 10px 0px 0px 0px;
+    font-style: italic;
+}
 
 .area_info {
     width: 100%;

@@ -23,7 +23,7 @@ const Footer = () => {
 
                             <Logo LogoMarca={LogoMarca} marca={"Sabino"} foco={"Cânion"} className={style.corFora} />
                             <div className={style.desc_texto}>
-                                A sua autoridade em hardware premium e soluções tecnológicas de luxo.
+                                Mais do que explicações, construímos bases sólidas para o seu futuro.
                             </div>
                         </div>
                         <div className={style.contacto}>
