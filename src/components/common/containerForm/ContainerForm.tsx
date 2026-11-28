@@ -9,7 +9,7 @@ interface ContainerFormProps {
 const ContainerForm = ({ children, className = "", onSubmit = () => { } }: ContainerFormProps) => {
 
     return (
-        <form className={className} onSubmit={() => { }}>
+        <form className={className} onSubmit={() => { onSubmit() }}>
             {children}
         </form>
     )

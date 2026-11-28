@@ -10,7 +10,7 @@ interface TextareaProps {
 
 const Textarea = ({ id, className = "", placeholder = "", value, onChange = () => { } }: TextareaProps) => {
     return (
-        <textarea id={id} className={className} placeholder={placeholder} required={true} value={value} onChange={() => { }} />
+        <textarea id={id} className={className} placeholder={placeholder} required={true} value={value} onChange={() => { onChange() }} />
     );
 };
 

@@ -14,7 +14,7 @@ interface InputNormalProps {
 const InputNormal = ({ type, id, placeholder, value, className = "", onChange = () => { }, onInvalid = () => { }, onInput = () => { }, minLength }: InputNormalProps) => {
 
     return (
-        <input type={type} className={className} id={id} placeholder={placeholder} minLength={minLength} onInvalid={() => { }} onInput={() => { }} required={true} value={value} onChange={() => { }} />
+        <input type={type} className={className} id={id} placeholder={placeholder} minLength={minLength} onInvalid={() => { onInvalid() }} onInput={() => { onInput() }} required={true} value={value} onChange={() => { onChange() }} />
     );
 }
 

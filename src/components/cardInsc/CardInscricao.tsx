@@ -1,5 +1,5 @@
 import style from "./CardInscricao.module.css";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Button from "../button/Button";
 import ContainerDiv from "../common/containerDiv/ContainerDiv";
 import ContainerForm from "../common/containerForm/ContainerForm";
@@ -39,6 +39,7 @@ const CardInscricao = ({ }) => {
             "mens": textarea
         }
 
+        console.log(dadosMens);
 
     };
 
@@ -55,6 +56,16 @@ const CardInscricao = ({ }) => {
     const onInput = () => {
     };
 
+    useEffect(() => {
+        onChangeNome()
+        onChangeEmail()
+        onChangeTextarea()
+        onChangeContacto()
+        onSubmit()
+        limparCampos()
+        onInvalid()
+        onInput()
+    }, [])
     return (
         <ContainerDiv id="contaienrInsc" className={style.contaienrInsc} onClick={() => { }} >
             <ContainerSection id={""} onClick={() => { }} className={style.container_mens}>
