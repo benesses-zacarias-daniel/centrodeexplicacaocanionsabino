@@ -3,14 +3,23 @@
     padding: 0;
     box-sizing: border-box;
     scroll-behavior: smooth;
+    text-decoration: none;
 }
 
-body {
+body,
+html,
+#root {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    justify-content: flex-start;
+    flex-wrap: wrap;
     font-family: var(--fonte-corpo);
-    color: var(--texto-escuro);
-    background-color: var(--branco);
     line-height: 1.65;
-    font-size: 16px;
+    font-size: .9rem;
+    background-color: var(--azulMedio);
 }
 
 h1,

@@ -1,0 +1,20 @@
+.areaAutor {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+    color: var(--branco);
+}
+
+.infoAutor {
+    width: 100%;
+    text-align: center;
+}
+
+.linkAutor {
+    color: var(--dourado);
+    text-decoration: none;
+    font-weight: 700;
+}

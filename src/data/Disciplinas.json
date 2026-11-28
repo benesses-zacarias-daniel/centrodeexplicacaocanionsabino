@@ -1,0 +1,39 @@
+[
+    {
+        "id": 1,
+        "titulo": "Disciplinas",
+        "minDesc": "Explicações pensadas para facilitar o entendimento real de cada tema.",
+        "disciplinas": [
+            {
+                "id": 1,
+                "disciplina": "Matemática",
+                "minDesc": "Álgebra, funções, geometria e resolução prática de exercícios."
+            },
+            {
+                "id": 2,
+                "disciplina": "Física",
+                "minDesc": "Mecânica, termodinámica, electricidade e preparação para avalições"
+            },
+            {
+                "id": 3,
+                "disciplina": "Química",
+                "minDesc": "Química geral, estequiometria, reacções e resolução de fichas"
+            },
+            {
+                "id": 4,
+                "disciplina": "Informática & Programação",
+                "minDesc": "Lógica de programação, fundamentos digitais e apoio prático"
+            },
+            {
+                "id": 5,
+                "disciplina": "Português & Redação",
+                "minDesc": "Leitura, interpretação, gramática e estrutura de textos."
+            },
+            {
+                "id": 6,
+                "disciplina": "Preparação de Exames",
+                "minDesc": "Revisão focada nos pontos essenciais e resolução de provas."
+            }
+        ]
+    }
+]

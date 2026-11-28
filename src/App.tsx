@@ -1,11 +1,14 @@
-import './App.css'
+import './App.css';
+import ContainerDiv from './components/common/containerDiv/ContainerDiv';
+import UserLayout from './pages/userLayout/UserLayout';
+import "./style/global.css";
 
-function App() {
+const App = () => {
 
   return (
-    <section id="center">
-      <div>BZD</div>
-    </section>
+    <ContainerDiv id={"containerApp"} className='' onClick={() => { }}>
+      <UserLayout />
+    </ContainerDiv>
   )
 }
 

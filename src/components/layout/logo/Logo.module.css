@@ -1,0 +1,56 @@
+.areaLogo,
+.areaMarca {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 4px;
+}
+
+.iconeLogo {
+    width: 42px;
+    height: 42px;
+}
+
+.areaMarca {
+    height: 100%;
+    align-items: flex-start;
+    justify-content: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+    padding: 0px 0px 5px 0px;
+}
+
+.areaNome {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 4px;
+    color: var(--preto_principal);
+    font-weight: 700;
+    font-size: 1rem;
+}
+
+.areaNome,
+.centroExp {
+    height: 17px;
+}
+
+
+.centroExp {
+    font-size: .8rem;
+    color: var(--dourado);
+    font-weight: 500;
+}
+
+.area_foco {
+    color: var(--dourado_claro);
+}
+
+.corNormal {
+    color: var(--preto_principal);
+}

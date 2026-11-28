@@ -1,0 +1,37 @@
+[
+    {
+        "id": 1,
+        "titulo": "Horário de Funcionamento",
+        "minInfo": "Turnos estruturados para se adaptarem à rotina escolar do aluno.",
+        "infoAds": [
+            {
+                "id": 1,
+                "periodo": "Manhã",
+                "dias": "Segunda a Sexta",
+                "hora": "08 : 00 --- 11 : 30",
+                "info": "Turmas reduzidas e reforço escolar contínuo."
+            },
+            {
+                "id": 2,
+                "periodo": "Tarde",
+                "dias": "Segunda a Sexta",
+                "hora": "14 : 00 --- 17 : 30",
+                "info": "Ideal para acompanhamentos pós-aulas e resolução de tarefas."
+            },
+            {
+                "id": 3,
+                "periodo": "Sábado",
+                "dias": "Sábados",
+                "hora": "08 : 30 --- 13 : 00",
+                "info": "Revisões intensivas, dúvidas acumuladas e simulados."
+            },
+            {
+                "id": 4,
+                "periodo": "Domingo",
+                "dias": "Domingos",
+                "hora": "14 : 00 --- 17 : 00",
+                "info": "Turmas reduzidas e reforço escolar contínuo."
+            }
+        ]
+    }
+]

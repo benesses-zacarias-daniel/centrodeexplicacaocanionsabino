@@ -1,0 +1,24 @@
+input,
+textarea {
+    width: 290px;
+    padding: 5px;
+    background-color: transparent;
+    border: 2px solid var(--bordaSuave) !important;
+    color: var(--textoEscuro);
+    border-radius: 6px;
+    outline: none;
+}
+
+input {
+    height: 35px;
+}
+
+textarea {
+    resize: none;
+}
+
+input:focus,
+textarea:focus {
+    color: var(--textoEscuro);
+    border: 2px solid var(--dourado) !important;
+}

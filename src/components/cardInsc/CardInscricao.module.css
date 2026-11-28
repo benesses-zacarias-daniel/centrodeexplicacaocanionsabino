@@ -1,0 +1,117 @@
+.contaienrInsc {
+    width: 100%;
+    background-color: var(--bordaSuave);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+    padding: 30px 10px 20px 10px;
+}
+
+.container_mens {
+    width: 320px;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+    border: 2px solid var(--bordaSuave);
+    background-color: var(--cinzaClaro);
+    border-radius: 10px;
+    color: var(--textoEscuro);
+}
+
+
+.texto_info {
+    width: 100%;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+}
+
+.titulo_mens {
+    color: var(--douradoHover);
+    text-align: center;
+    width: 100%;
+    padding: 5px 0px 5px 0px;
+}
+
+.icone_mens {
+    padding: 2px 0px 0px 0px;
+    transform: rotate(-10deg);
+}
+
+.info {
+    width: 100%;
+    padding: 5px 0px 5px 0px;
+    text-align: center;
+}
+
+.area_form_mens {
+    width: 100%;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.area_preencher,
+.mensagem_preencher {
+    width: 100%;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.area_inputs,
+.input,
+.area_campo_mens,
+.area_enviar_mens {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.label_input {
+    width: 100%;
+    text-align: justify;
+}
+
+.area_campo_mens {
+    text-align: center;
+}
+
+.campo_mens {
+    height: 190px;
+}
+
+.area_enviar_mens {
+    padding: 5px 0px 5px 0px;
+}
+
+.btn_mens {
+    width: 240px;
+    border-radius: 6px;
+    background-color: var(--dourado);
+    padding: 5px;
+    height: 35px;
+    color: var(--testoEscuro);
+    font-weight: 800;
+}
+
+.btn_mens:hover {
+    background-color: var(--douradoHover);
+}

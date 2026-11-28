@@ -1,0 +1,68 @@
+.containerHorario {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+    background-color: var(--cinzaClaro);
+    padding: 30px 10px 20px 10px;
+    gap: 25px;
+}
+
+.containerHors {
+    gap: 20px;
+}
+
+.containerHors,
+.areaPeriodo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+}
+
+.cardHors {
+    width: 340px;
+    height: 190px;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: var(--azulEscuro);
+    color: var(--branco);
+    gap: 60px;
+}
+
+.areaPeriodo {
+    width: 90px;
+    height: 30px;
+    padding: 5px;
+    background-color: var(--dourado);
+    color: var(--textoEscuro);
+    border-radius: 15px;
+    font-weight: 500;
+}
+
+.tituloHor,
+.minInfoHor {
+    text-align: center;
+}
+
+.areaDias {
+    font-size: 1rem;
+}
+
+.areaHora {
+    font-size: 1.3rem;
+    margin: 5px 0px 0px 0px;
+    color: var(--dourado);
+}
+
+.areaDias,
+.areaHora {
+    font-weight: 700;
+}
+
+.areaDias,
+.areaInfo {
+    margin: 8px 0px 0px 0px;
+}

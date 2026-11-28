@@ -1,0 +1,43 @@
+header,
+.areaInscricaoHeader,
+.areaInscricaoHeader {
+    width: 100%;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: row;
+    flex-shrink: 0;
+    flex-wrap: wrap;
+    padding: 5px 10px 5px 10px;
+}
+
+header {
+    background-color: var(--azulEscuro);
+}
+
+.areaInscricaoHeader,
+.areaInscricaoHeader {
+    height: 100%;
+    padding: 0;
+}
+
+.containerHeaderLogo {
+    width: 60%;
+    color: var(--branco);
+}
+
+.areaInscricaoHeader {
+    width: 40%;
+    justify-content: flex-end;
+}
+
+.btn_insc {
+    width: 90px;
+    background-color: var(--dourado) !important;
+    color: var(--textoEscuro);
+}
+
+.btn_insc:hover {
+    background-color: var(--douradoHover);
+}

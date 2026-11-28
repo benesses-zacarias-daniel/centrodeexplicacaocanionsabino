@@ -1,0 +1,13 @@
+.containerAcesso {
+    width: 100%;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+.containerAcesso button {
+    color: var(--branco);
+}
