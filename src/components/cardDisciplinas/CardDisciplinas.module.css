@@ -20,6 +20,10 @@
     color: var(--textoEscuro);
 }
 
+.areaMinInfoCardDis {
+    width: 100%;
+}
+
 .containerDiscip h2 {
     width: 100%;
     text-align: justify;
