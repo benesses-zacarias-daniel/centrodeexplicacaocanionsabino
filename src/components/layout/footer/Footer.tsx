@@ -9,9 +9,9 @@ import CardAcesso from "../../cardAcesso/CardAcesso";
 const Footer = () => {
     const linkEmail = `mailto:imperialelectronicoscontacto@gmail.com`;
     const mens = "Olá, tudo bem? Gostaria de saber mais sobre à Cânion Sabino!"
-    const num1 = "258 84 975 4315";
+    const num1 = "258 84 366 7456";
     const linkWhatsApp1 = `https://wa.me/${num1}?text=${mens}`;
-    const num2 = "258 87 000 6914";
+    const num2 = "258 87 726 7456";
     const linkWhatsApp2 = `https://wa.me/${num2}?text=${mens}`;
 
     return (
