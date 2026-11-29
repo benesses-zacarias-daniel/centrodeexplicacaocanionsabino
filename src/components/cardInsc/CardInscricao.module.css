@@ -9,7 +9,7 @@
     padding: 30px 10px 20px 10px;
 }
 
-.container_mens {
+.containerContInsc {
     width: 320px;
     padding: 10px;
     display: flex;
@@ -24,7 +24,7 @@
 }
 
 
-.texto_info {
+.textoInfoInsc {
     width: 100%;
     display: flex;
     align-items: flex-start;
@@ -33,16 +33,11 @@
     flex-wrap: wrap;
 }
 
-.titulo_mens {
+.tituloInsc {
     color: var(--douradoHover);
     text-align: center;
     width: 100%;
     padding: 5px 0px 5px 0px;
-}
-
-.icone_mens {
-    padding: 2px 0px 0px 0px;
-    transform: rotate(-10deg);
 }
 
 .info {
@@ -51,7 +46,7 @@
     text-align: center;
 }
 
-.area_form_mens {
+.areaFormInsc {
     width: 100%;
     display: flex;
     align-items: flex-start;
@@ -61,8 +56,8 @@
     gap: 10px;
 }
 
-.area_preencher,
-.mensagem_preencher {
+.areaPreencher,
+.areaInscMens {
     width: 100%;
     display: flex;
     align-items: flex-start;
@@ -72,10 +67,11 @@
     gap: 10px;
 }
 
-.area_inputs,
+.areaInputs,
+.areaInputsDiscip,
 .input,
-.area_campo_mens,
-.area_enviar_mens {
+.areaCampoInsc,
+.areaEnviarInsc {
     width: 100%;
     display: flex;
     align-items: center;
@@ -85,24 +81,62 @@
     gap: 8px;
 }
 
-.label_input {
+.labelInput {
     width: 100%;
     text-align: justify;
 }
 
-.area_campo_mens {
+.areaInputsDiscip {
+    justify-content: flex-start;
+    flex-direction: row;
+}
+
+.areaInputsDiscip {
+    padding: 0px 0px 0px 6px;
+}
+
+.inputDiscip {
+    width: 20px;
+    height: 20px;
+}
+
+.selectClPe {
+    width: 295px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.select {
+    border: 2px solid var(--bordaSuave);
+    border-radius: 10px;
+    padding: 10px;
+    width: 100%;
+    /* background: none; */
+}
+
+.areaCampoInsc {
     text-align: center;
 }
 
-.campo_mens {
-    height: 190px;
+.campoInscMens {
+    height: 120px;
 }
 
-.area_enviar_mens {
+.alertaInsc {
+    width: 100%;
+    text-align: center;
+    font-size: .8rem;
+    font-style: italic;
+}
+
+.areaEnviarInsc {
     padding: 5px 0px 5px 0px;
 }
 
-.btn_mens {
+.btnInsEviar {
     width: 240px;
     border-radius: 6px;
     background-color: var(--dourado);
@@ -112,6 +146,6 @@
     font-weight: 800;
 }
 
-.btn_mens:hover {
+.btnInsEviar:hover {
     background-color: var(--douradoHover);
 }

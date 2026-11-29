@@ -16,7 +16,7 @@ html,
     align-content: center;
     justify-content: flex-start;
     flex-wrap: wrap;
-    font-family: var(--fonte-corpo);
+    font-family: var(--fonteCorpo);
     line-height: 1.65;
     font-size: .9rem;
     background-color: var(--azulMedio);
@@ -26,6 +26,6 @@ h1,
 h2,
 h3,
 .fonte-titulo {
-    font-family: var(--fonte-titulo);
+    font-family: var(--fonteTitulo);
     letter-spacing: 0.3px;
 }

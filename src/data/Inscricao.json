@@ -1,0 +1,90 @@
+{
+    "id": 1,
+    "titulo": "Área de Inscrição",
+    "minInfo": "Preencha os dados abiaxo para reservar vaga ou pedir informações sobre turmas ou horários.",
+    "inputs": [
+        {
+            "id": 1,
+            "label": "Nome Completo do Aluno",
+            "placeholder": "Ex.: Benesses Zacarias Daniel",
+            "type": "text"
+        },
+        {
+            "id": 2,
+            "label": "Telefone/WhatsApp",
+            "placeholder": "E.: 87 000 9641",
+            "type": "phone"
+        }
+    ],
+    "classes": [
+        {
+            "id": 1,
+            "cat": "Ensino Básico (1a - 6a)",
+            "value": "eb"
+        },
+        {
+            "id": 2,
+            "cat": "Ensino Secundário (7a - 12a)",
+            "value": "es"
+        },
+        {
+            "id": 3,
+            "cat": "Preparação de Exames de Admissão",
+            "value": "prepex"
+        }
+    ],
+    "discipliaPrincipal": [
+        {
+            "id": 1,
+            "label": "Matemática",
+            "value": "mat"
+        },
+        {
+            "id": 2,
+            "label": "Físca",
+            "value": "fis"
+        },
+        {
+            "id": 3,
+            "label": "Química",
+            "value": "qui"
+        },
+        {
+            "id": 4,
+            "label": "Português",
+            "value": "port"
+        },
+        {
+            "id": 5,
+            "label": "Disciplinas Universitárias",
+            "value": "dispU"
+        }
+    ],
+    "periodo": [
+        {
+            "id": 1,
+            "cat": "Manhã",
+            "value": "man"
+        },
+        {
+            "id": 2,
+            "cat": "Tarde",
+            "value": "tar"
+        },
+        {
+            "id": 3,
+            "cat": "Sábado",
+            "value": "sab"
+        },
+        {
+            "id": 4,
+            "cat": "Domingo",
+            "value": "dom"
+        }
+    ],
+    "textarea": {
+        "id": 1,
+        "label": "Dúvidas ou Observações (Opcional)",
+        "placeholder": "Ex.: Preciso de reforço em equações e preparação para teste..."
+    }
+}

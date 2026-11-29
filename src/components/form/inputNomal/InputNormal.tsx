@@ -1,7 +1,7 @@
 import "../Input.css";
 
 interface InputNormalProps {
-    type: "text" | "submit" | "reset";
+    type: "text" | "phone";
     id: string;
     placeholder: string;
     value: string;

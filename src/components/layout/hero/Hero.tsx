@@ -19,7 +19,7 @@ const Hero = () => {
                 </div>
                 <div className={style.areaTituloDesc}>
                     <h2>
-                        O caminho certo para dominar os seus estutos.
+                        O caminho certo para dominar os seus estudos.
                     </h2>
                     <div className={style.areaDescHero}>
                         <p>Explicações organizadas, reforço escolar e preparação para exames com acompanhamento próximo e clareza em cada conteúdo.</p>
