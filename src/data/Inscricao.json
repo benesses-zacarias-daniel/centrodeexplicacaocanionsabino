@@ -1,18 +1,18 @@
 {
     "id": 1,
     "titulo": "Área de Inscrição",
-    "minInfo": "Preencha os dados abiaxo para reservar vaga ou pedir informações sobre turmas ou horários.",
+    "minInfo": "Preencha os dados abaixo para reservar vaga ou pedir informações sobre turmas ou horários.",
     "inputs": [
         {
             "id": 1,
             "label": "Nome Completo do Aluno",
-            "placeholder": "Ex.: Benesses Zacarias Daniel",
+            "placeholder": "Ex.: São Tomé",
             "type": "text"
         },
         {
             "id": 2,
             "label": "Telefone/WhatsApp",
-            "placeholder": "E.: 87 000 9641",
+            "placeholder": "E.: 86 000 9741",
             "type": "phone"
         }
     ],

@@ -1,6 +1,6 @@
 .contaienrInsc {
     width: 100%;
-    background-color: var(--bordaSuave);
+    background-color: var(--branco);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -17,10 +17,11 @@
     justify-content: center;
     flex-direction: column;
     flex-wrap: wrap;
-    border: 2px solid var(--bordaSuave);
     background-color: var(--cinzaClaro);
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.373);
     border-radius: 10px;
     color: var(--textoEscuro);
+    margin: 15px 0px 0px 0px;
 }
 
 
@@ -34,7 +35,7 @@
 }
 
 .tituloInsc {
-    color: var(--douradoHover);
+    /* color: var(--douradoHover); */
     text-align: center;
     width: 100%;
     padding: 5px 0px 5px 0px;
