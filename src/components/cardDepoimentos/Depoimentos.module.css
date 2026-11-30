@@ -1,0 +1,111 @@
+.sessaoDepoimentos,
+.containerDepsGeral,
+.containerDepsGeral,
+.containerContSessaoTextos,
+.containerContSessaoImgs,
+.minInfoDeps,
+.areaImgDep {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    background-color: var(--branco);
+}
+
+.minInfoDeps {
+    text-align: center;
+    padding: 0px 0px 10px 0px;
+}
+
+.sessaoDepoimentos {
+    gap: 10px;
+    padding: 20px 10px 30px 10px;
+}
+
+.containerDepsGeral {
+    height: 100%;
+    gap: 25px;
+}
+
+.containerContSessaoTextos,
+.containerContSessaoImgs {
+    width: 330px;
+    height: 230px;
+    padding: 8px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.373);
+}
+
+.containerContSessaoImgs {
+    height: 330px;
+}
+
+.areaImg {
+    width: 90px;
+    height: 90px;
+}
+
+.areaImg img {
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 50px;
+    border: 2px solid var(--douradoHover);
+}
+
+.nomeTexto {
+    color: var(--dourado);
+}
+
+.dep,
+.tituloDisc,
+.nomeAno {
+    width: 100%;
+    text-align: center;
+}
+
+.nomeAno {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    gap: 155px;
+}
+
+.tituloDisc,
+.nomeAno {
+    color: var(--azulMedio);
+}
+
+.areaImgDep {
+    position: relative;
+    flex: 1;
+}
+
+.areaImgDep img {
+    position: absolute;
+    width: 180px;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.notaTeste {
+    position: absolute;
+    bottom: 5px;
+    right: 70px;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    width: 50px;
+    border-radius: 10px;
+    background: var(--branco);
+    color: var(--azulMedio);
+}
+
+.nota {
+    color: var(--dourado);
+}

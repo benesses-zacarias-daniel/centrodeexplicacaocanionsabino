@@ -1,0 +1,55 @@
+.containerCartaz,
+.containerCartazCont,
+.containerContSessaoImgs,
+.areaInfoCart {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    background-color: var(--branco);
+    padding: 20px 10px 30px 10px;
+}
+
+.containerCartaz,
+.containerCartazCont {
+    gap: 25px;
+
+}
+
+.containerCartazCont,
+.areaInfoCart {
+    padding: 0;
+}
+
+.containerContSessaoImgs {
+    gap: 10px;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.373);
+}
+
+.containerContSessaoImgs img {
+    width: 330px;
+    height: 340px;
+    border-radius: 10px;
+}
+
+.btnLinkCont {
+    width: 200px;
+}
+
+.btnContCart {
+    width: 200px;
+}
+
+.linkContCart {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    border-radius: 8px;
+    color: var(--textoSuave);
+    background-color: var(--bordaSuave);
+}

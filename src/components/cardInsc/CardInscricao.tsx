@@ -7,6 +7,9 @@ import InputNormal from "../form/inputNomal/InputNormal";
 import Textarea from "../form/textarea/Textarea";
 import ContainerSection from "../common/containerSect/ContainerSection";
 import Inscricao from "../../data/Inscricao.json";
+import Img from "../img/Img";
+import GPS from "../../assets/icons/gps.svg";
+import Chamada from "../../assets/icons/chamadaDif.svg";
 
 const CardInscricao = ({ }) => {
 
@@ -34,16 +37,13 @@ const CardInscricao = ({ }) => {
     };
 
     const onSubmit = async () => {
-        const dadosMens = {
-            "nome": nome,
-            "telefone": contacto,
-            "email": email,
-            "lida": false,
-            "mens": textarea
-        }
-
-        console.log(dadosMens);
-
+        // const dadosMens = {
+        //     "nome": nome,
+        //     "telefone": contacto,
+        //     "email": email,
+        //     "lida": false,
+        //     "mens": textarea
+        // }
     };
 
     const limparCampos = () => {
@@ -117,8 +117,8 @@ const CardInscricao = ({ }) => {
                             }}>
                                 {Inscricao?.classes?.map((cat) => {
                                     return (
-                                        <option key={cat.id} value={cat.value} className={style.opcao} onClick={() => {
-                                        }}>{cat.cat}</option>
+                                        <option key={cat.id} value={cat?.value} className={style.opcao} onClick={() => {
+                                        }}>{cat?.cat}</option>
                                     )
                                 })}
                             </select>
@@ -157,23 +157,57 @@ const CardInscricao = ({ }) => {
                             }}>
                                 {Inscricao?.periodo?.map((periodo) => {
                                     return (
-                                        <option key={periodo.id} value={periodo.value} className={style.opcao} onClick={() => {
-                                        }}>{periodo.cat}</option>
+                                        <option key={periodo?.id} value={periodo?.value} className={style.opcao} onClick={() => {
+                                        }}>{periodo?.cat}</option>
                                     )
                                 })}
                             </select>
+                        </div>
+                        <div className={style.areaInputs}>
+                            <div className={style.labelInput}>
+                                <label htmlFor={Inscricao?.inputs[1]?.id.toString()}>
+                                    <h5>
+                                        Localização
+                                    </h5>
+                                </label>
+                            </div>
+                            <div className={style.inputLoc}>
+                                <Img src={GPS} alt={"Ícone de GPS"} />
+                                <p>Fina Clínica, Rua dos Coqueiros</p>
+                            </div>
+                            <div className={style.inputLoc}>
+                                <Img src={GPS} alt={"Ícone de GPS"} />
+                                <p>Marrere, Próx. do Merc. 3 Caminhos</p>
+                            </div>
+                        </div>
+                        <div className={style.areaInputs}>
+                            <div className={style.labelInput}>
+                                <label htmlFor={Inscricao?.inputs[1]?.id.toString()}>
+                                    <h5>
+                                        Contactos
+                                    </h5>
+                                </label>
+                            </div>
+                            <div className={style.inputLoc}>
+                                <Img src={Chamada} alt={"Ícone de Chamada"} />
+                                <p>84 366 7456</p>
+                            </div>
+                            <div className={style.inputLoc}>
+                                <Img src={Chamada} alt={"Ícone de Chamada"} />
+                                <p>87 726 7456</p>
+                            </div>
                         </div>
                     </div>
                     <div className={style.areaInscMens}>
                         <div className={style.labelInput}>
                             <label htmlFor="mens">
                                 <h5>
-                                    {Inscricao.textarea.label}
+                                    {Inscricao?.textarea?.label}
                                 </h5>
                             </label>
                         </div>
                         <div className={style.areaCampoInsc}>
-                            <Textarea placeholder={Inscricao.textarea.placeholder} className={style.campoInscMens} id={"mens"} value={textarea} onChange={() => { }} />
+                            <Textarea placeholder={Inscricao?.textarea?.placeholder} className={style.campoInscMens} id={"mens"} value={textarea} onChange={() => { }} />
                         </div>
                     </div>
                     <div className={style.alertaInsc}>Para confirmar a sua inscrição você precisa pagar uma taxa de inscrição. E enviando o comprovativo pelo WhatsApp!</div>

@@ -1,8 +1,26 @@
 [
     {
         "id": 1,
-        "tituloAv": "",
-        "textoAv": "",
-        "linkInfoAv": ""
+        "tituloAv": "Inscrições para Preparação de Exames",
+        "textoAv": "Encontrei o smartphone e a TV que procurava com ótimo preço e garantia.",
+        "visivel": true,
+        "mensConAviso": "Olá, como está? Vi o aviso no Site gostaria de inscrever-me para preparar os exames!",
+        "textoBtn": "Fazer Inscrição no WhatsApp"
+    },
+    {
+        "id": 2,
+        "tituloAv": "Desconto de 20% na Inscrição",
+        "textoAv": "Encontrei o smartphone e a TV que procurava com ótimo preço e garantia.",
+        "visivel": true,
+        "mensConAviso": "Olá, como está? Vi o aviso no Site gostaria de inscrever-me para preparar os exames!",
+        "textoBtn": "Fazer Inscrição no WhatsApp"
+    },
+    {
+        "id": 3,
+        "tituloAv": "Promoção de Dezembro",
+        "textoAv": "Encontrei o smartphone e a TV que procurava com ótimo preço e garantia.",
+        "visivel": false,
+        "mensConAviso": "Olá, como está? Vi o aviso no Site gostaria de inscrever-me para preparar os exames!",
+        "textoBtn": "Fazer Inscrição no WhatsApp"
     }
 ]
