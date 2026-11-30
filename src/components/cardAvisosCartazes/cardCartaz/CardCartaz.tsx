@@ -4,12 +4,13 @@ import ContainerDiv from "../../common/containerDiv/ContainerDiv";
 import ContainerSection from "../../common/containerSect/ContainerSection";
 import Img from "../../img/Img";
 
-
 interface CardCart {
     id: number;
     srcCart: string;
     altCart: string;
     mensContactar: string;
+    textoBtn: string;
+    textoBtnD: string;
 }
 
 interface CardCartazProps {
@@ -32,11 +33,18 @@ const CardCartaz = ({ cartaz }: CardCartazProps) => {
                         return (
                             <ContainerDiv key={cart.id} id={"containerContSessaoImgs"} className={style.containerContSessaoImgs} onClick={() => { }}>
                                 <Img src={cart?.srcCart} alt={cart?.altCart} className={style.imgDepProva} />
-                                <Button className={style.btnContCart} children={
-                                    <a href={linkContactar} className={style.linkContCart}>
-                                        Contactar
-                                    </a>
-                                } />
+                                <div className={style.areaBtnAcaoCart}>
+                                    <Button className={style.btnContCart} children={
+                                        <a href={linkContactar} className={style.linkContCart}>
+                                            {cart?.textoBtn}
+                                        </a>
+                                    } />
+                                    <Button className={style.btnContDown} children={
+                                        <a href={cart?.srcCart} className={style.linkContDown}>
+                                            {cart?.textoBtnD}
+                                        </a>
+                                    } />
+                                </div>
                             </ContainerDiv>
                         )
                     })
