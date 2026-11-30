@@ -11,7 +11,7 @@ import Img from "../img/Img";
 import GPS from "../../assets/icons/gps.svg";
 import Chamada from "../../assets/icons/chamadaDif.svg";
 
-const CardInscricao = ({ }) => {
+const CardInscricao = () => {
 
     const [nome, setNome] = useState("");
     const [email, setEmail] = useState("");
@@ -68,6 +68,7 @@ const CardInscricao = ({ }) => {
         limparCampos()
         onInvalid()
         onInput()
+        console.log(email + contacto);
     }, []);
 
     return (
