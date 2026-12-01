@@ -16,14 +16,14 @@ const Logo = ({ LogoMarca, marca, foco, className = style.corNormal }: LogoProps
         <ContainerDiv className={style.areaLogo}>
             <Img src={LogoMarca} alt={LogoMarca} className={style.iconeLogo} />
             <div className={style.areaMarca} >
-                <div className={style.areaNome}>
+                <h5 className={style.areaNome}>
                     <div className={style.area_foco}>
                         {foco}
                     </div>
                     <div className={className}>
                         {marca}
                     </div>
-                </div>
+                </h5>
                 <div className={style.centroExp}>
                     Centro de Explicação
                 </div>

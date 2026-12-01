@@ -8,6 +8,8 @@ interface CardCart {
     id: number;
     srcCart: string;
     altCart: string;
+    srcDownCart: string;
+    nomeDownCart: string;
     mensContactar: string;
     textoBtn: string;
     textoBtnD: string;
@@ -35,12 +37,12 @@ const CardCartaz = ({ cartaz }: CardCartazProps) => {
                                 <Img src={cart?.srcCart} alt={cart?.altCart} className={style.imgDepProva} />
                                 <div className={style.areaBtnAcaoCart}>
                                     <Button className={style.btnContCart} children={
-                                        <a href={linkContactar} className={style.linkContCart}>
+                                        <a href={linkContactar} className={style.linkContCart} target={"_blank"}>
                                             {cart?.textoBtn}
                                         </a>
                                     } />
                                     <Button className={style.btnContDown} children={
-                                        <a href={cart?.srcCart} className={style.linkContDown}>
+                                        <a href={cart?.srcDownCart} className={style.linkContDown} download={cart.nomeDownCart}>
                                             {cart?.textoBtnD}
                                         </a>
                                     } />

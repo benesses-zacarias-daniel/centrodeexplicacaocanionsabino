@@ -39,7 +39,7 @@ const CardAviso = ({ aviso }: CardAvisoProps) => {
                                 </p>
 
                                 <Button className={style.btnLinkCont} children={
-                                    <a href={linkContactar} className={style.linkCont}>
+                                    <a href={linkContactar} className={style.linkCont} target={"_blank"}>
                                         {aviso?.textoBtn}
                                     </a>
                                 } />
