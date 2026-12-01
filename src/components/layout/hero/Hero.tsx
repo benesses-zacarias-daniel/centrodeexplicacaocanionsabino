@@ -4,6 +4,7 @@ import ContainerDiv from "../../common/containerDiv/ContainerDiv";
 import ContainerSection from "../../common/containerSect/ContainerSection";
 import Img from "../../img/Img";
 import LogoHero from "../../../assets/logo/logoCS2.png"
+import scrollConteudo from "../../../utils/scrollConteudo";
 
 
 const Hero = () => {
@@ -26,8 +27,8 @@ const Hero = () => {
                     </div>
                 </div>
                 <div className={style.areaInsHor}>
-                    <Button children={"Fazer Inscrição"} onClick={() => { }} className={style.btnInsHor} type={"button"} />
-                    <Button children={"Ver Horários"} onClick={() => { }} className={style.btnHor} type={"button"} />
+                    <Button children={"Fazer Inscrição"} onClick={() => { scrollConteudo("contaienrInsc") }} className={style.btnInsHor} type={"button"} />
+                    <Button children={"Ver Horários"} onClick={() => { scrollConteudo("containerHorario") }} className={style.btnHor} type={"button"} />
                 </div>
                 <div className={style.areaLogo}>
                     <Img src={LogoHero} alt={"Logo da CS"} className={style.logoHero} />

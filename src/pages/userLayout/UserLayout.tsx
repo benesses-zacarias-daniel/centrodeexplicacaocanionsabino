@@ -23,9 +23,10 @@ import CardEquipa from "../../components/cardEquipa/CardEquipa";
 const UserLayout = () => {
 
     const depoimento = DepoimentosTexto.filter((dep) => dep.visivel === true);
+    const depoimentoImgs = DepoimentosImg.filter((dep) => dep.visivel === true);
     const cartaz = Cartaz.filter((cart) => cart.visivel === true);
-    const aviso = Avisos.filter((av) => av.visivel === true)
-    const equipa = Equipa.filter((eq) => eq.visivel === true)
+    const aviso = Avisos.filter((av) => av.visivel === true);
+    const equipa = Equipa.filter((eq) => eq.visivel === true);
 
     return (
         <ContainerDiv className={style.containerUserLayout} id={"containerUserLayout"} onClick={() => { }}>
@@ -36,7 +37,7 @@ const UserLayout = () => {
                 <CardHorario infoHorarios={Hararios[0]} />
                 <CardInscricao />
                 <CardDepoimentosTextos depoimentos={depoimento} />
-                <CardDepoimentosImgs depoimentos={DepoimentosImg} />
+                <CardDepoimentosImgs depoimentos={depoimentoImgs} />
                 <CardAviso aviso={aviso} />
                 <CardCartaz cartaz={cartaz} />
                 <CardEquipa equipa={equipa} />

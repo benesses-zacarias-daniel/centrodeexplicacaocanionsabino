@@ -3,6 +3,7 @@ import ContainerDiv from "../../common/containerDiv/ContainerDiv";
 import Logo from "../logo/Logo";
 import LogoMarca from "../../../assets/logo/logoCS.png";
 import Button from "../../button/Button";
+import scrollConteudo from "../../../utils/scrollConteudo";
 
 const Header = () => {
     return (
@@ -13,7 +14,7 @@ const Header = () => {
             </ContainerDiv>
 
             <ContainerDiv id={"areaInscricaoHeader"} className={style.areaInscricaoHeader} onClick={() => { }}>
-                <Button children={"Inscrições"} className={style.btn_insc} onClick={() => { }} />
+                <Button children={"Inscrições"} className={style.btn_insc} onClick={() => { scrollConteudo("contaienrInsc") }} />
             </ContainerDiv>
 
         </header>
