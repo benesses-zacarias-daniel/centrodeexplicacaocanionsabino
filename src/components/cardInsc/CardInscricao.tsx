@@ -1,5 +1,5 @@
 import style from "./CardInscricao.module.css";
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import Button from "../button/Button";
 import ContainerDiv from "../common/containerDiv/ContainerDiv";
 import ContainerForm from "../common/containerForm/ContainerForm";
@@ -10,66 +10,108 @@ import Inscricao from "../../data/Inscricao.json";
 import Img from "../img/Img";
 import GPS from "../../assets/icons/gps.svg";
 import Chamada from "../../assets/icons/chamadaDif.svg";
+import Select from "../form/select/Select";
+import InputCheck from "../form/inputCheck/InputCheck";
+
+interface DadosInsc {
+    nome: string;
+    contacto: string;
+    classe: string;
+    disciplinas: string[];
+    periodo: string;
+    texto: string;
+}
 
 const CardInscricao = () => {
+    const [dadosInsc, setDadosInsc] = useState<DadosInsc>({ "nome": "", "contacto": "", "classe": "eb", "disciplinas": [""], "periodo": "man", "texto": "" });
+    const [textoOps, setTextoOps] = useState({ "periodo": "", "classe": "" })
+    const onChangeNome = (evt: React.ChangeEvent<HTMLInputElement>) => {
+        const { value } = evt.target;
+        setDadosInsc((prenv) => ({ ...prenv, "nome": value }));
+    }
 
-    const [nome, setNome] = useState("");
-    const [email, setEmail] = useState("");
-    const [textarea, setTextarea] = useState("");
-    const [contacto, setContacto] = useState("");
+    const onChangeContacto = (evt: React.ChangeEvent<HTMLInputElement>) => {
+        const { value } = evt.target;
+        setDadosInsc((prenv) => ({ ...prenv, "contacto": value }));
+    }
 
-    //Funções
-    const onChangeNome = () => {
-        setNome("")
-    };
+    const onChangeClasse = (evt: React.ChangeEvent<HTMLSelectElement>) => {
+        const textoSelect = evt?.target?.selectedOptions[0]?.text ?? "";
+        const { value } = evt?.target
 
-    const onChangeEmail = () => {
+        setDadosInsc((prenv) => ({ ...prenv, "classe": value }));
 
-        setEmail("")
-    };
+        setTextoOps((textos) => {
+            return { ...textos, "classe": textoSelect }
+        });
 
-    const onChangeTextarea = () => {
-        setTextarea("");
-    };
+        console.log(textoSelect);
 
-    const onChangeContacto = () => {
-        setContacto("");
-    };
+        console.log(textoOps);
+    }
 
-    const onSubmit = async () => {
-        // const dadosMens = {
-        //     "nome": nome,
-        //     "telefone": contacto,
-        //     "email": email,
-        //     "lida": false,
-        //     "mens": textarea
-        // }
+    const filtrarDisciplina = (id: number) => {
+        const discip = Inscricao?.discipliaPrincipal.filter((discip) => discip.id === id);
+        return discip[0];
+    }
+
+    const onChangeDisciplinas = (disciplina: string, evt: React.ChangeEvent<HTMLInputElement>) => {
+        const { checked } = evt.target;
+        setDadosInsc(
+            (prenv) => ({ ...prenv, disciplinas: checked ? [...prenv.disciplinas, disciplina] : prenv.disciplinas.filter((disc) => disc !== disciplina) })
+        );
+    }
+
+    const onChangePeridodo = (evt: React.ChangeEvent<HTMLSelectElement>) => {
+        const textoSelect = evt?.target?.selectedOptions[0]?.text ?? "";
+        const { value } = evt?.target
+
+        setDadosInsc((prenv) => ({ ...prenv, "periodo": value }));
+
+        setTextoOps((textos) => {
+            return { ...textos, "periodo": textoSelect }
+        });
+        console.log(textoOps);
+    }
+
+    const onChangeTexto = (evt: React.ChangeEvent<HTMLTextAreaElement>) => {
+        const { value } = evt.target;
+        setDadosInsc((prenv) => ({ ...prenv, "texto": value }));
+    }
+
+    const mensagem = () => {
+
+        const num = "258 84 366 7456";
+        let discs = "";
+        const disciplina = dadosInsc?.disciplinas?.slice(1);
+
+        disciplina.map((disc, pos) => {
+            if (pos < disciplina?.length - 1) {
+                discs += disc + ", "
+            } else {
+                discs += disc
+            }
+        });
+
+        const mens = `Olá, tudo bem? Meu nome é ${dadosInsc.nome}! Gostria de inscrever-me pra ter aulas de ${discs}. No período da ${textoOps?.periodo}, do nível ${textoOps?.classe}. 
+        Nota: 
+        Meu número é ${dadosInsc.contacto}
+        ${dadosInsc.texto}`
+
+        return { "url": `https://wa.me/${num}?text=${mens}` }
+    }
+
+    const onSubmit = async (evt: React.FormEvent<HTMLFormElement>) => {
+        evt.preventDefault();
+
+        const { url } = mensagem();
+        window.open(url, "_blank", "nooper,noreferrer");
+        limparCampos();
     };
 
     const limparCampos = () => {
-        setNome("");
-        setEmail("");
-        setContacto("");
-        setTextarea("");
+        setDadosInsc({ "nome": "", "contacto": "", "classe": "eb", "disciplinas": [""], "periodo": "Manhã", "texto": "" })
     }
-    //Funções de Controle dos Inputs
-    const onInvalid = () => {
-    };
-
-    const onInput = () => {
-    };
-
-    useEffect(() => {
-        onChangeNome()
-        onChangeEmail()
-        onChangeTextarea()
-        onChangeContacto()
-        onSubmit()
-        limparCampos()
-        onInvalid()
-        onInput()
-        console.log(email + contacto);
-    }, []);
 
     return (
         <ContainerDiv id="contaienrInsc" className={style.contaienrInsc} onClick={() => { }} >
@@ -80,7 +122,7 @@ const CardInscricao = () => {
                 {Inscricao?.minInfo}
             </div>
             <ContainerSection id={""} onClick={() => { }} className={style.containerContInsc}>
-                <ContainerForm className={style.areaFormInsc} onSubmit={() => { }}>
+                <ContainerForm className={style.areaFormInsc} onSubmit={(evt) => { onSubmit(evt) }}>
                     <div className={style.areaPreencher}>
                         <div className={style.areaInputs}>
                             <div className={style.labelInput}>
@@ -91,7 +133,17 @@ const CardInscricao = () => {
                                 </label>
                             </div>
                             <div className={style.input}>
-                                <InputNormal type={"text"} placeholder={Inscricao?.inputs[0]?.placeholder} className={""} value={nome} id={Inscricao?.inputs[0]?.id.toString()} onChange={() => { }} onInput={() => { }} onInvalid={() => { }} />
+                                <InputNormal type={"text"} placeholder={Inscricao?.inputs[0]?.placeholder} className={""} value={dadosInsc?.nome} id={Inscricao?.inputs[0]?.id.toString()} onChange={(evt) => {
+                                    onChangeNome(evt)
+                                }} onInput={(evt) => {
+                                    evt.currentTarget.setCustomValidity("");
+                                }} onInvalid={(evt) => {
+                                    if (evt.currentTarget.validity.valueMissing) {
+                                        evt.currentTarget.setCustomValidity("Preencha o seu nome completo")
+                                    } else if (evt.currentTarget.validity.tooShort) {
+                                        evt.currentTarget.setCustomValidity("O nome deve ter pelo menus 10 caracteres!")
+                                    }
+                                }} />
                             </div>
                         </div>
                         <div className={style.areaInputs}>
@@ -103,7 +155,17 @@ const CardInscricao = () => {
                                 </label>
                             </div>
                             <div className={style.input}>
-                                <InputNormal type={"phone"} placeholder={Inscricao?.inputs[1]?.placeholder} className={""} value={nome} id={Inscricao?.inputs[1]?.id.toString()} onChange={() => { }} onInput={() => { }} onInvalid={() => { }} />
+                                <InputNormal type={"phone"} placeholder={Inscricao?.inputs[1]?.placeholder} className={""} value={dadosInsc?.contacto} id={Inscricao?.inputs[1]?.id.toString()} onChange={(evt) => {
+                                    onChangeContacto(evt);
+                                }} onInput={(evt) => {
+                                    evt.currentTarget.setCustomValidity("");
+                                }} onInvalid={(evt) => {
+                                    if (evt.currentTarget.validity.valueMissing) {
+                                        evt.currentTarget.setCustomValidity("Preencha o número de telefone")
+                                    } else if (evt.currentTarget.validity.tooShort) {
+                                        evt.currentTarget.setCustomValidity("o número deve ter no mínimo 9 digitos!")
+                                    }
+                                }} />
                             </div>
                         </div>
                         <div className={style.selectClPe}>
@@ -114,15 +176,9 @@ const CardInscricao = () => {
                                     </h5>
                                 </label>
                             </div>
-                            <select name={"classes"} id={"classes"} className={style.select} onChange={() => {
-                            }}>
-                                {Inscricao?.classes?.map((cat) => {
-                                    return (
-                                        <option key={cat.id} value={cat?.value} className={style.opcao} onClick={() => {
-                                        }}>{cat?.cat}</option>
-                                    )
-                                })}
-                            </select>
+                            <Select name={"classes"} id={"classes"} value={dadosInsc?.classe} opcoes={Inscricao?.classes} onChange={(evt) => {
+                                onChangeClasse(evt);
+                            }} />
                         </div>
                         <div className={style.areaInputs}>
                             <div className={style.labelInput}>
@@ -133,17 +189,11 @@ const CardInscricao = () => {
                                 </label>
                             </div>
                             {
-                                Inscricao?.discipliaPrincipal?.map((discip, pos) => {
-                                    return (
+                                <InputCheck onInvalid={(evt) => { }} discip={Inscricao?.discipliaPrincipal} onChange={(id, evt) => {
+                                    const discip = filtrarDisciplina(id);
+                                    onChangeDisciplinas(discip.label, evt);
 
-                                        <div key={discip.id + pos} className={style.areaInputsDiscip}>
-                                            <input type={"checkbox"} className={style.inputDiscip} id={`${discip.value}_${discip.id}`} value={discip.value} />
-                                            <label htmlFor={`${discip.value}_${discip.id}`}>
-                                                {discip.label}
-                                            </label>
-                                        </div>
-                                    )
-                                })
+                                }} />
                             }
                         </div>
                         <div className={style.selectClPe}>
@@ -154,15 +204,9 @@ const CardInscricao = () => {
                                     </h5>
                                 </label>
                             </div>
-                            <select name={"periodo"} id={"periodo"} className={style.select} onChange={() => {
-                            }}>
-                                {Inscricao?.periodo?.map((periodo) => {
-                                    return (
-                                        <option key={periodo?.id} value={periodo?.value} className={style.opcao} onClick={() => {
-                                        }}>{periodo?.cat}</option>
-                                    )
-                                })}
-                            </select>
+                            <Select id={"periodo"} name={"periodo"} opcoes={Inscricao?.periodo} value={dadosInsc?.periodo} onChange={(evt) => {
+                                onChangePeridodo(evt);
+                            }} />
                         </div>
                         <div className={style.areaInputs}>
                             <div className={style.labelInput}>
@@ -208,7 +252,9 @@ const CardInscricao = () => {
                             </label>
                         </div>
                         <div className={style.areaCampoInsc}>
-                            <Textarea placeholder={Inscricao?.textarea?.placeholder} className={style.campoInscMens} id={"mens"} value={textarea} onChange={() => { }} />
+                            <Textarea placeholder={Inscricao?.textarea?.placeholder} className={style.campoInscMens} id={"mens"} value={dadosInsc?.texto} onChange={(evt) => {
+                                onChangeTexto(evt);
+                            }} />
                         </div>
                     </div>
                     <div className={style.alertaInsc}>Para confirmar a sua inscrição você precisa pagar uma taxa de inscrição. E enviando o comprovativo pelo WhatsApp!</div>

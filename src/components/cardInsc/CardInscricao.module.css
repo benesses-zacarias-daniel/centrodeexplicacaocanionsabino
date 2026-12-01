@@ -95,6 +95,15 @@
     gap: 8px;
 }
 
+.selectClPe {
+    width: 295px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-direction: column;
+    gap: 7px;
+}
+
 .labelInput {
     width: 100%;
     text-align: justify;
@@ -112,23 +121,6 @@
 .inputDiscip {
     width: 20px;
     height: 20px;
-}
-
-.selectClPe {
-    width: 295px;
-    display: flex;
-    align-items: flex-start;
-    justify-content: center;
-    flex-direction: column;
-    gap: 7px;
-}
-
-.select {
-    border: 2px solid var(--bordaSuave);
-    border-radius: 10px;
-    padding: 10px;
-    width: 100%;
-    background: none;
 }
 
 .areaCampoInsc {
