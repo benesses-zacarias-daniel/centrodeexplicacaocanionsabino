@@ -94,7 +94,7 @@ const CardInscricao = () => {
         });
 
         const mens = `Olá, tudo bem? Meu nome é ${dadosInsc.nome}! Gostria de inscrever-me pra ter aulas de ${discs}. No período da ${textoOps?.periodo}, do nível ${textoOps?.classe}. 
-        Nota: 
+        Nota:    
         Meu número é ${dadosInsc.contacto}
         ${dadosInsc.texto}`
 
