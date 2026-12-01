@@ -189,7 +189,7 @@ const CardInscricao = () => {
                                 </label>
                             </div>
                             {
-                                <InputCheck onInvalid={(evt) => { }} discip={Inscricao?.discipliaPrincipal} onChange={(id, evt) => {
+                                <InputCheck onInvalid={() => { }} discip={Inscricao?.discipliaPrincipal} onChange={(id, evt) => {
                                     const discip = filtrarDisciplina(id);
                                     onChangeDisciplinas(discip.label, evt);
 
