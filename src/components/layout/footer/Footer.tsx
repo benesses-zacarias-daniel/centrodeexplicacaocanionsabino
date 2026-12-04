@@ -7,7 +7,7 @@ import Logo from "../logo/Logo";
 import CardAcesso from "../../cardAcesso/CardAcesso";
 
 const Footer = () => {
-    const linkEmail = `mailto:centrodeexplicacaocanionsabinocontacto@gmail.com`;
+    const linkEmail = `mailto:canionsabino.lda@gmail.com`;
     const mens = "Olá, tudo bem? Gostaria de saber mais sobre à Cânion Sabino!"
     const num1 = "258 84 366 7456";
     const linkWhatsApp1 = `https://wa.me/${num1}?text=${mens}`;
@@ -35,7 +35,7 @@ const Footer = () => {
                             <div className={style.email}>
                                 <a href={linkEmail} className={style.link_footer_nav}>
                                     <p>
-                                        cecanionsabinocontacto@gmail.com
+                                        canionsabino.lda@gmail.com
                                     </p>
                                 </a>
                             </div>
