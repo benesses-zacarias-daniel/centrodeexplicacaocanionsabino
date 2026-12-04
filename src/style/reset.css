@@ -8,22 +8,6 @@
     -webkit-tap-highlight-color: transparent;
 }
 
-body,
-html,
-#root {
-    width: 100%;
-    height: 100%;
-    display: flex;
-    flex-direction: column;
-    align-content: center;
-    justify-content: flex-start;
-    flex-wrap: wrap;
-    font-family: var(--fonteCorpo);
-    line-height: 1.65;
-    font-size: .9rem;
-    background-color: var(--azulMedio);
-}
-
 h1,
 h2,
 h3,
